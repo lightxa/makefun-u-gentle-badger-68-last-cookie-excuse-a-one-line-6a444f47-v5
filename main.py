@@ -4,7 +4,7 @@ from pathlib import Path
 
 LINE = (
     'Santa left a note: "No cookies, I\'m driving the sleigh." '
-    "I ate the last one so nobody could tempt him. Safety first."
+    "I ate the last one. Designated eater, at your service."
 )
 
 
